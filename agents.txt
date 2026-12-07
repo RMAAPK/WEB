@@ -1,0 +1,6 @@
+For AI Agents
+Each folder have seprate `agents.txt` to build read them all ...
+as for refrence playbook this is rmaa web that mean everything is project websites seprate ones
+expect main that sits on root domain rmaa.pk all other projects sits on subdomain like <dir-name>.rmaa.pk
+ai agent should read each stuff to build websites
+trade dress and vibes should be same as root means main agents must note it
