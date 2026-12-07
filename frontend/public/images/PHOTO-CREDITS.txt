@@ -1,0 +1,4 @@
+Prototype imagery notes:
+- cnc-machining.jpg and cnc-engineer.jpg are copies of the repository's existing public/titan-2m.jpg and public/titan-3m.jpg assets.
+- cnc-wood-router.jpg was sourced from Pexels: https://www.pexels.com/photo/5974053/
+Replace all prototype imagery with RMAA-owned photography before production.
