@@ -1,0 +1,3 @@
+# RMAA shared visual identity
+
+Use rmaa.pk as the visual reference for project subdomains, but keep their copy and imagery specific to each project. The root site uses a near-black canvas (#0b0b0f), charcoal panels (#141419), warm white text (#f7f5f2), muted warm gray (#aaa39a), orange accents (#eb5e28), and sand-colored italic highlights (#d8c3a5). Use DM Sans for body and headings, DM Mono for small labels, and italic Playfair Display for editorial accents. Reference patterns include a slim utility bar, a clean brand/navigation header, orange pill CTAs, prominent editorial imagery, and a full-width index or metrics strip when useful. Main content is capped at 1160px; preserve keyboard focus and responsive spacing.
