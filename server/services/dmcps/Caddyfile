@@ -1,3 +1,0 @@
-{$DOMAIN_NAME} {
-    reverse_proxy mcp-server:3000
-}

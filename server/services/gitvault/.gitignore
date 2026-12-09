@@ -1,4 +1,0 @@
-.env
-*.log
-data/
-custom/conf/app.ini
